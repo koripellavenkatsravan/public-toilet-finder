@@ -1,0 +1,12 @@
+/* Public toilets in Kiel, Germany (OpenStreetMap: amenity=toilets).
+   Run on https://overpass-turbo.eu, then Export -> GeoJSON -> save as toilets.geojson.
+   A bounding box is used (south, west, north, east) instead of searching for the name
+   "Kiel", because other places are also called Kiel (e.g. a district of Antwerp, Belgium).
+   "out center" turns toilets mapped as areas/buildings into single points. */
+[out:json][timeout:60];
+(
+  node["amenity"="toilets"](54.26,10.04,54.45,10.25);
+  way["amenity"="toilets"](54.26,10.04,54.45,10.25);
+  relation["amenity"="toilets"](54.26,10.04,54.45,10.25);
+);
+out center tags;

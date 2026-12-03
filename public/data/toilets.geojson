@@ -1,0 +1,1982 @@
+{
+ "type": "FeatureCollection",
+ "generator": "overpass-turbo",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-02T13:57:24Z",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "way/26741445",
+   "properties": {
+    "@id": "way/26741445",
+    "access": "private",
+    "amenity": "toilets",
+    "building": "yes",
+    "seamark:small_craft_facility:category": "toilets;showers",
+    "seamark:type": "small_craft_facility",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.178285,
+     54.329955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/68237544",
+   "properties": {
+    "@id": "way/68237544",
+    "access": "permit",
+    "amenity": "toilets",
+    "building": "yes",
+    "name": "WC Sporthafen",
+    "note": "for sailors only",
+    "operator": "Sporthafen Kiel-Wellingdorf",
+    "seamark:small_craft_facility:category": "toilets",
+    "seamark:type": "small_craft_facility",
+    "source": "Bing",
+    "wheelchair": "yes",
+    "wikidata": "Q55827846",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1710088,
+     54.3288204
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/187021269",
+   "properties": {
+    "@id": "way/187021269",
+    "access": "customers",
+    "amenity": "toilets",
+    "building": "yes",
+    "fee": "no",
+    "shower": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1820848,
+     54.4115568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/227141947",
+   "properties": {
+    "@id": "way/227141947",
+    "amenity": "toilets",
+    "building": "yes",
+    "opening_hours": "Apr 01 - Oct 15: Mo-Su 10:00-23:30",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1519995,
+     54.3463146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/274208649",
+   "properties": {
+    "@id": "way/274208649",
+    "amenity": "toilets",
+    "building": "yes",
+    "fee": "yes",
+    "material": "metal",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "opening_hours:lastcheck": "2017-08-23",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1405455,
+     54.323023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/293594713",
+   "properties": {
+    "@id": "way/293594713",
+    "amenity": "toilets",
+    "building": "yes",
+    "drinking_water": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1751314,
+     54.3328918
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/294137645",
+   "properties": {
+    "@id": "way/294137645",
+    "amenity": "toilets",
+    "building": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1875527,
+     54.4015945
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/342447810",
+   "properties": {
+    "@id": "way/342447810",
+    "access": "customers",
+    "addr:housenumber": "58",
+    "addr:street": "Mecklenburger Straße",
+    "amenity": "toilets",
+    "building": "yes",
+    "check_date": "2022-10-09",
+    "fee": "no",
+    "toilets:disposal": "flush",
+    "wheelchair": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1466285,
+     54.3638981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/380002557",
+   "properties": {
+    "@id": "way/380002557",
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "toilets",
+    "building:levels": "1",
+    "check_date:opening_hours": "2026-06-17",
+    "fee": "yes",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su 10:00-19:00",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1334972,
+     54.3188253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/386156627",
+   "properties": {
+    "@id": "node/386156627",
+    "amenity": "toilets",
+    "fee": "no",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1269335,
+     54.3218628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/387494966",
+   "properties": {
+    "@id": "node/387494966",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date": "2026-06-13",
+    "check_date:opening_hours": "2026-06-13",
+    "fee": "no",
+    "opening_hours": "Mo-Su,PH 08:00-18:00",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1354117,
+     54.3229901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/429486572",
+   "properties": {
+    "@id": "node/429486572",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "fee": "no",
+    "seamark:small_craft_facility:category": "toilets",
+    "seamark:type": "small_craft_facility",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1710787,
+     54.427834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/464125876",
+   "properties": {
+    "@id": "node/464125876",
+    "amenity": "toilets",
+    "fee": "no",
+    "operator": "Minigolf & Mee(h)r",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1900514,
+     54.4029063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/602430192",
+   "properties": {
+    "@id": "way/602430192",
+    "amenity": "toilets",
+    "building": "yes",
+    "building:levels": "1",
+    "roof:shape": "flat",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1893252,
+     54.3992429
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/611663445",
+   "properties": {
+    "@id": "node/611663445",
+    "amenity": "toilets",
+    "check_date": "2024-08-08",
+    "check_date:opening_hours": "2024-08-24",
+    "fee": "yes",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "operator": "Abfallwirtschaftsbetrieb Kiel",
+    "unisex": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1317544,
+     54.3298988
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/718898598",
+   "properties": {
+    "@id": "way/718898598",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date:opening_hours": "2026-08-04",
+    "fee": "yes",
+    "indoor": "room",
+    "level": "1",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Hering",
+    "toilets:disposal": "flush",
+    "website": "https://www.wc-fresh.com/standort/kiel-hauptbahnhof/",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.131406,
+     54.3151352
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/799336888",
+   "properties": {
+    "@id": "node/799336888",
+    "amenity": "toilets",
+    "fee": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1744656,
+     54.3287476
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/846736680",
+   "properties": {
+    "@id": "node/846736680",
+    "amenity": "toilets",
+    "fee": "no",
+    "note": "Behindertentoilette",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1870364,
+     54.3277499
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/893806703",
+   "properties": {
+    "@id": "way/893806703",
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "yes",
+    "fee": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0543702,
+     54.3221337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/993627910",
+   "properties": {
+    "@id": "way/993627910",
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "yes",
+    "changing_table": "no",
+    "toilets:disposal": "flush",
+    "unisex": "yes",
+    "wheelchair": "limited",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1754813,
+     54.3326605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1107789218",
+   "properties": {
+    "@id": "way/1107789218",
+    "access": "customers",
+    "amenity": "toilets",
+    "building": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1843888,
+     54.4126701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1160228040",
+   "properties": {
+    "@id": "way/1160228040",
+    "access": "yes",
+    "amenity": "toilets",
+    "building": "toilets",
+    "centralkey": "eurokey",
+    "changing_table": "yes",
+    "charge": "0.5 EUR",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "operator": "ABK Abfallwirtschaftsbetrieb Kiel",
+    "toilets:disposal": "flush",
+    "unisex": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1510735,
+     54.3337092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1317423852",
+   "properties": {
+    "@id": "way/1317423852",
+    "amenity": "toilets",
+    "building": "toilets",
+    "fee": "yes",
+    "supervised": "no",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1743313,
+     54.3951688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1338810698",
+   "properties": {
+    "@id": "way/1338810698",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "description": "WC, Rollstuhlgerecht, Barrierefrei",
+    "fee": "no",
+    "level": "0",
+    "operator": "Karrierecenter der Bundeswehr Kiel",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1388637,
+     54.3592645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/1397093846",
+   "properties": {
+    "@id": "node/1397093846",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "fee": "yes",
+    "name": "WC - Center im CAP Kiel",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1323872,
+     54.31493
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505709568",
+   "properties": {
+    "@id": "way/1505709568",
+    "amenity": "toilets",
+    "drinking_water": "yes",
+    "female": "yes",
+    "indoor": "room",
+    "level": "3",
+    "male": "yes",
+    "ref": "C23-3.17",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814728,
+     54.3341026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505709569",
+   "properties": {
+    "@id": "way/1505709569",
+    "amenity": "toilets",
+    "drinking_water": "yes",
+    "female": "no",
+    "indoor": "room",
+    "level": "3",
+    "male": "yes",
+    "ref": "C23-3.18",
+    "toilets:access": "yes",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal",
+    "unisex": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814946,
+     54.3340865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505712809",
+   "properties": {
+    "@id": "way/1505712809",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "3",
+    "name": "WC Damen",
+    "ref": "C23-3.11",
+    "toilets:disposal": "flush",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1809886,
+     54.3342138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505712810",
+   "properties": {
+    "@id": "way/1505712810",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "3",
+    "name": "WC Damen Vorraum",
+    "ref": "C23-3.11",
+    "toilets:disposal": "flush",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810287,
+     54.3342193
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505712811",
+   "properties": {
+    "@id": "way/1505712811",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "3",
+    "name": "WC All gender",
+    "ref": "C23-3.10",
+    "toilets:disposal": "flush",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810196,
+     54.3341995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505807453",
+   "properties": {
+    "@id": "way/1505807453",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "1",
+    "male": "yes",
+    "name": "All Gender WC",
+    "ref": "C23-1.10",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810158,
+     54.3342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505807454",
+   "properties": {
+    "@id": "way/1505807454",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "1",
+    "male": "no",
+    "name": "WC-Damen",
+    "ref": "C23-1.11",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810049,
+     54.3342143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505853108",
+   "properties": {
+    "@id": "way/1505853108",
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "no",
+    "indoor": "room",
+    "level": "0",
+    "name": "WC-barrierefrei",
+    "ref": "C23-0.23",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814583,
+     54.3342255
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505853109",
+   "properties": {
+    "@id": "way/1505853109",
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "no",
+    "female": "yes",
+    "indoor": "room",
+    "level": "0",
+    "name": "WC-Damen",
+    "ref": "C23-0.24",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814305,
+     54.3342143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505853110",
+   "properties": {
+    "@id": "way/1505853110",
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "no",
+    "indoor": "room",
+    "level": "0",
+    "male": "yes",
+    "name": "WC-Herren",
+    "ref": "C23-0.25",
+    "room": "toilet",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814151,
+     54.334166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505897452",
+   "properties": {
+    "@id": "way/1505897452",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "2",
+    "male": "no",
+    "name": "WC-Damen",
+    "ref": "C23-2.11",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810115,
+     54.3342119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505897456",
+   "properties": {
+    "@id": "way/1505897456",
+    "amenity": "toilets",
+    "drinking_water": "yes",
+    "female": "yes",
+    "indoor": "room",
+    "level": "2",
+    "male": "yes",
+    "name": "WC-Barrierefrei",
+    "ref": "C23-2.10",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1810292,
+     54.3341954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505923974",
+   "properties": {
+    "@id": "way/1505923974",
+    "amenity": "toilets",
+    "drinking_water": "yes",
+    "female": "no",
+    "indoor": "room",
+    "level": "2",
+    "male": "yes",
+    "name": "WC-Herren",
+    "ref": "C23-2.22",
+    "toilets:access": "yes",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal",
+    "unisex": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1815029,
+     54.3340854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1505923978",
+   "properties": {
+    "@id": "way/1505923978",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "2",
+    "male": "yes",
+    "name": "WC-Barrierefrei",
+    "ref": "C23-2.21",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814893,
+     54.3341014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506675924",
+   "properties": {
+    "@id": "way/1506675924",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "2",
+    "name": "WC Herren",
+    "ref": "C12-2.59",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795608,
+     54.330424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506709343",
+   "properties": {
+    "@id": "way/1506709343",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "3",
+    "name": "WC Herren",
+    "ref": "C12-3.48",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795178,
+     54.3305128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506709349",
+   "properties": {
+    "@id": "way/1506709349",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "3",
+    "name": "WC Damen",
+    "ref": "C12-3.52",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1796472,
+     54.330499
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506768461",
+   "properties": {
+    "@id": "way/1506768461",
+    "amenity": "toilets",
+    "level": "0",
+    "name": "WC-All Gender",
+    "ref": "C12-0.18",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1794098,
+     54.3309165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506789646",
+   "properties": {
+    "@id": "way/1506789646",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "2",
+    "name": "Damen WC",
+    "ref": "C12-2.02",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790732,
+     54.3305595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506789647",
+   "properties": {
+    "@id": "way/1506789647",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "2",
+    "male": "yes",
+    "name": "Herren WC",
+    "ref": "C12-2.03",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790793,
+     54.3305766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506795031",
+   "properties": {
+    "@id": "way/1506795031",
+    "access": "private",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "0",
+    "male": "yes",
+    "room": "private",
+    "unisex": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814392,
+     54.3341049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506893828",
+   "properties": {
+    "@id": "way/1506893828",
+    "amenity": "toilets",
+    "female": "no",
+    "indoor": "room",
+    "level": "1",
+    "male": "yes",
+    "name": "WC-Herren",
+    "ref": "C23-1.22",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal",
+    "unisex": "no",
+    "wheelchair": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1815002,
+     54.3340841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506893829",
+   "properties": {
+    "@id": "way/1506893829",
+    "amenity": "toilets",
+    "female": "yes",
+    "indoor": "room",
+    "level": "1",
+    "male": "yes",
+    "name": "WC-All-Gender",
+    "ref": "C23-1.21",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated",
+    "unisex": "yes",
+    "wheelchair": "no",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1814848,
+     54.3340997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898225",
+   "properties": {
+    "@id": "way/1506898225",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Herren",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795403,
+     54.330359
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898226",
+   "properties": {
+    "@id": "way/1506898226",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Damen",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795493,
+     54.3303877
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898240",
+   "properties": {
+    "@id": "way/1506898240",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Damen",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1797153,
+     54.3304919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898243",
+   "properties": {
+    "@id": "way/1506898243",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Herren",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795645,
+     54.3304349
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898244",
+   "properties": {
+    "@id": "way/1506898244",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Damen",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1795575,
+     54.3304131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506898246",
+   "properties": {
+    "@id": "way/1506898246",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Barrierefrei",
+    "ref": "C12-1.65a",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.179714,
+     54.3304093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506934647",
+   "properties": {
+    "@id": "way/1506934647",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Damen",
+    "ref": "C12-1.02",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790733,
+     54.3305603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506934648",
+   "properties": {
+    "@id": "way/1506934648",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Herren",
+    "ref": "C12-1.03",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790805,
+     54.3305769
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506934659",
+   "properties": {
+    "@id": "way/1506934659",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "Gäste WC Herren",
+    "ref": "C12-1.37",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790396,
+     54.3304951
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506934660",
+   "properties": {
+    "@id": "way/1506934660",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "Gäste WC Damen",
+    "ref": "C12-1.36",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1790326,
+     54.3304751
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "way/1506934673",
+   "properties": {
+    "@id": "way/1506934673",
+    "amenity": "toilets",
+    "indoor": "room",
+    "level": "1",
+    "name": "WC Behinderte",
+    "ref": "C12-1.44a",
+    "wheelchair": "yes",
+    "@geometry": "center"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1788458,
+     54.330329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2000442145",
+   "properties": {
+    "@id": "node/2000442145",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date:wheelchair": "2021-03-02",
+    "fee": "no",
+    "note": "Rollstuhlgerechte Toilette",
+    "wheelchair": "yes",
+    "wheelchair:description": "Während der regulären Öffnungszeiten Mo-Fr 7:30-17:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1355946,
+     54.3271982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2330010395",
+   "properties": {
+    "@id": "node/2330010395",
+    "amenity": "toilets",
+    "check_date": "2021-07-14",
+    "fee": "no",
+    "opening_hours": "Mo-Sa 08:00-22:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1467479,
+     54.311217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2358878992",
+   "properties": {
+    "@id": "node/2358878992",
+    "amenity": "toilets",
+    "check_date": "2025-08-01",
+    "check_date:opening_hours": "2023-09-08",
+    "fee": "no",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 12:00-21:00; Su 12:00-20:00",
+    "opening_hours:signed": "no",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1216348,
+     54.3225776
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2358879070",
+   "properties": {
+    "@id": "node/2358879070",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "entrance": "yes",
+    "fee": "yes",
+    "level": "0",
+    "opening_hours": "Mo,Th 06:00-16:00; Tu,We,Fr 08:00-18:00; Sa,Su 10:00-18:00",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1369421,
+     54.3418348
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2509339485",
+   "properties": {
+    "@id": "node/2509339485",
+    "amenity": "toilets",
+    "check_date": "2021-09-01",
+    "fee": "no",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1156802,
+     54.3473678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2509339486",
+   "properties": {
+    "@id": "node/2509339486",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date": "2021-09-01",
+    "fee": "no",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1176207,
+     54.3457223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/2977061302",
+   "properties": {
+    "@id": "node/2977061302",
+    "amenity": "toilets",
+    "toilets:disposal": "flush"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1894588,
+     54.4013959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3247690854",
+   "properties": {
+    "@id": "node/3247690854",
+    "access": "customers",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date": "2025-07-31",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1812305,
+     54.3296917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3266625901",
+   "properties": {
+    "@id": "node/3266625901",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "fee": "no",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1152733,
+     54.3481558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/3717577954",
+   "properties": {
+    "@id": "node/3717577954",
+    "access": "yes",
+    "addr:floor": "0",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "charge": "0.50 EUR",
+    "check_date": "2025-11-30",
+    "check_date:opening_hours": "2025-05-11",
+    "fee": "yes",
+    "level": "0",
+    "material": "metal",
+    "note": "closed for the night(?)",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1309131,
+     54.31112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/4068469089",
+   "properties": {
+    "@id": "node/4068469089",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1276044,
+     54.3450439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6533867001",
+   "properties": {
+    "@id": "node/6533867001",
+    "access": "yes",
+    "amenity": "toilets",
+    "baby_feeding": "room",
+    "baby_feeding:description": "Bequemer Stuhl im Wickelraum",
+    "changing_table": "yes",
+    "changing_table:fee": "no",
+    "changing_table:location": "dedicated_room",
+    "fee": "no",
+    "level": "0;1",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.097782,
+     54.3126024
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6660269792",
+   "properties": {
+    "@id": "node/6660269792",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "fee": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1306742,
+     54.3167854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6699012253",
+   "properties": {
+    "@id": "node/6699012253",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "changing_table:count": "1",
+    "changing_table:description": "Im Vorraum der Damentoilette",
+    "changing_table:fee": "no",
+    "changing_table:location": "room",
+    "level": "2",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1296011,
+     54.3181629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/6699885988",
+   "properties": {
+    "@id": "node/6699885988",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "hot_water": "no",
+    "opening_hours": "24/7",
+    "operator": "Stadt Kiel",
+    "toilets:access": "yes",
+    "toilets:disposal": "flush",
+    "toilets:handwashing": "no",
+    "toilets:num_chambers": "2",
+    "toilets:paper_supplied": "no",
+    "toilets:position": "urinal",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1317043,
+     54.3157075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7428732903",
+   "properties": {
+    "@id": "node/7428732903",
+    "access": "yes",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "check_date:wheelchair": "2025-02-14",
+    "fee": "yes",
+    "toilets:disposal": "flush",
+    "unisex": "yes",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1258641,
+     54.3281213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7666836086",
+   "properties": {
+    "@id": "node/7666836086",
+    "access": "permissive",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "seasonal": "summer",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1512197,
+     54.3323583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/7859063566",
+   "properties": {
+    "@id": "node/7859063566",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "fee": "no",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1766601,
+     54.3445944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8061833566",
+   "properties": {
+    "@id": "node/8061833566",
+    "amenity": "toilets",
+    "fee": "no",
+    "opening_hours": "24/7",
+    "toilets:disposal": "flush",
+    "unisex": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1181225,
+     54.3142573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8354850167",
+   "properties": {
+    "@id": "node/8354850167",
+    "amenity": "toilets",
+    "changing_table": "no",
+    "check_date:wheelchair": "2026-08-16",
+    "fee": "no",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1388526,
+     54.3651827
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/8381053645",
+   "properties": {
+    "@id": "node/8381053645",
+    "access": "customers",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1156178,
+     54.3323462
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9201068951",
+   "properties": {
+    "@id": "node/9201068951",
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "no",
+    "female": "yes",
+    "male": "yes",
+    "toilets:disposal": "flush",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.10537,
+     54.3346849
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9332371858",
+   "properties": {
+    "@id": "node/9332371858",
+    "access": "customers",
+    "amenity": "toilets",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0527315,
+     54.3207693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/9405155145",
+   "properties": {
+    "@id": "node/9405155145",
+    "amenity": "toilets",
+    "fee": "no",
+    "level": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1307437,
+     54.3160867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10005047096",
+   "properties": {
+    "@id": "node/10005047096",
+    "access": "yes",
+    "amenity": "toilets",
+    "charge": "0.50 EUR",
+    "check_date": "2026-04-06",
+    "fee": "yes",
+    "level": "0",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "payment:notes": "no",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1331711,
+     54.316517
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/10117272855",
+   "properties": {
+    "@id": "node/10117272855",
+    "access": "customers",
+    "amenity": "toilets",
+    "centralkey": "eurokey",
+    "description": "Toilette für alle",
+    "operator": "ABK Abfallwirtschaftsbetrieb Kiel",
+    "toilets:disposal": "flush",
+    "website": "https://www.toiletten-fuer-alle.de/wo-wie/liste-standorte-der-toiletten-fuer-alle/bootshafen-kiel-steckbrief-toiletten-fuer-alle.html",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1377933,
+     54.3212623
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11048276630",
+   "properties": {
+    "@id": "node/11048276630",
+    "access": "customers",
+    "amenity": "toilets",
+    "female": "yes",
+    "male": "yes",
+    "toilets:disposal": "flush",
+    "toilets:position": "seated;urinal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0721101,
+     54.2857505
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/11840524975",
+   "properties": {
+    "@id": "node/11840524975",
+    "amenity": "toilets",
+    "changing_table": "yes",
+    "check_date": "2025-01-14",
+    "check_date:wheelchair": "2025-01-14",
+    "fee": "no",
+    "level": "1",
+    "opening_hours": "\"wie das Hörnbad\"",
+    "operator": "Kieler Schwimm- und Sportstättenbetriebe",
+    "toilets:disposal": "flush",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1350955,
+     54.3088675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12095916763",
+   "properties": {
+    "@id": "node/12095916763",
+    "access": "customers",
+    "amenity": "toilets",
+    "check_date": "2024-08-04",
+    "fee": "no",
+    "toilets:disposal": "flush",
+    "toilets:position": "inside",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1636672,
+     54.3795928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/12762023449",
+   "properties": {
+    "@id": "node/12762023449",
+    "amenity": "toilets",
+    "check_date": "2025-06-18",
+    "check_date:wheelchair": "2025-06-18",
+    "description": "Zugang über den Sitzbereich der Bäckerei",
+    "fee": "no",
+    "level": "0",
+    "toilets:disposal": "flush",
+    "toilets:handwashing": "yes",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.108709,
+     54.3087285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13075042433",
+   "properties": {
+    "@id": "node/13075042433",
+    "access": "private",
+    "amenity": "toilets"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1626999,
+     54.386192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13092617392",
+   "properties": {
+    "@id": "node/13092617392",
+    "access": "yes",
+    "amenity": "toilets",
+    "charge": "0.5 EUR",
+    "check_date": "2025-10-04",
+    "check_date:opening_hours": "2025-10-04",
+    "fee": "yes",
+    "opening_hours:signed": "no",
+    "toilets:disposal": "flush",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1579089,
+     54.3368229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13093893908",
+   "properties": {
+    "@id": "node/13093893908",
+    "access": "customers",
+    "amenity": "toilets",
+    "check_date": "2025-08-24",
+    "check_date:opening_hours": "2025-08-24",
+    "check_date:wheelchair": "2025-08-24",
+    "opening_hours": "24/7",
+    "toilets:disposal": "flush",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1575026,
+     54.3377318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "node/13851545948",
+   "properties": {
+    "@id": "node/13851545948",
+    "amenity": "toilets"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.087119,
+     54.298746
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "toilet-finder",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "ol": "^10.7.0",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@dataport/eslint-config-geodev": "^1.0.0-alpha.2",
+    "@eslint/js": "^9.39.1",
+    "@stylistic/eslint-plugin": "^5.6.1",
+    "@types/node": "^24.10.1",
+    "@typescript-eslint/eslint-plugin": "^8.48.1",
+    "@typescript-eslint/parser": "^8.48.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "@vue/tsconfig": "^0.8.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-vue": "^10.6.2",
+    "globals": "^16.5.0",
+    "jiti": "^2.6.1",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vite": "^7.2.6",
+    "vue-tsc": "^3.1.6"
+  },
+  "description": "Public toilet finder: OpenStreetMap toilets served via GeoServer WFS and shown on an OpenLayers map (Vue 3 + TypeScript).",
+  "keywords": ["openstreetmap", "geoserver", "wfs", "openlayers", "vue"],
+  "author": "",
+  "license": "MIT"
+}
